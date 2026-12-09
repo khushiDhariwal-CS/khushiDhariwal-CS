@@ -68,9 +68,9 @@ AI-Driven Civic Issue Resolution & Verification System.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=khushiDhariwal-CS&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=khushiDhariwal-CS&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushiDhariwal-CS&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=khushiDhariwal-CS&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
