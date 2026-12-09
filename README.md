@@ -65,6 +65,24 @@ AI-Driven Civic Issue Resolution & Verification System.
 ---
 
 ## 📊 GitHub Statistics
+---
+
+## 💼 Internship & Development Contributions
+
+### Full Stack Web Developer Intern – CollegePur
+
+Contributed to the CollegePur web development project as part of a collaborative development team.
+
+**Key Contributions:**
+- Successfully raised and merged 13 Pull Requests in the CollegePur frontend repository.
+- Worked with feature branches and collaborative Git workflows.
+- Contributed to frontend development and codebase improvements.
+- Worked on dependency management, authentication integration and platform enhancements.
+- Collaborated through code reviews and Pull Request-based development.
+
+**Technologies:** React.js | JavaScript | Git | GitHub | REST APIs
+
+🔗 [CollegePur Frontend Repository](https://github.com/collegepurgit/CP-Frontend-Website)
 
 <div align="center">
 
