@@ -16,9 +16,10 @@ My current focus is full-stack development with React, Next.js and the MERN stac
 
 | Project | What it explores | Source |
 | --- | --- | --- |
+| **HireSphere** | MERN recruitment and career development prototype; role-aware authentication, private résumé access, job applications and interview scheduling. [CI: 21 passing tests](https://github.com/khushiDhariwal-CS/HireSphere/actions/runs/53001478060). | [Repository](https://github.com/khushiDhariwal-CS/HireSphere) |
 | **CrowdCivic AI** | Civic issue reporting and AI-assisted verification, duplicate detection, and citizen/authority workflows. | [Repository](https://github.com/khushiDhariwal-CS/-CrowdCivic-AI-Verification-and-Resolution-System) |
 | **Personal portfolio** | Next.js and TypeScript portfolio with project case studies, responsive layouts, and contact form validation. | [Repository](https://github.com/khushiDhariwal-CS/My_Portfolio) |
-| **Tic-tac-toe** | JavaScript practice through a small interactive game. | [Repository](https://github.com/khushiDhariwal-CS/TIC-TAC-TOE) |
+
 
 ## Development experience
 
